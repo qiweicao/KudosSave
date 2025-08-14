@@ -1,0 +1,19 @@
+{
+  "name": "@kudos-save/frontend",
+  "version": "1.0.0",
+  "description": "赞省 KudosSave 前端项目",
+  "scripts": {
+    "dev:web": "pnpm --filter @kudos-save/web dev",
+    "build:web": "pnpm --filter @kudos-save/web build",
+    "lint": "pnpm --filter @kudos-save/web lint",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "kudos-save",
+    "记账",
+    "聊天",
+    "monorepo"
+  ],
+  "author": "KudosSave Team",
+  "license": "MIT"
+}

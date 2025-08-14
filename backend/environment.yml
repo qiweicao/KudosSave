@@ -1,0 +1,17 @@
+name: kudos
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - fastapi=0.104.1
+  - uvicorn
+  - pydantic=2.5.0
+  - python-multipart
+  - python-jose
+  - passlib
+  - python-dotenv
+  - pip
+  - pip:
+    # 如果有些包在 conda 中不可用，可以用 pip 安装
+    # - some-pip-only-package
